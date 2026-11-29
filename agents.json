@@ -5,7 +5,7 @@
    "id": "shoes",
    "name": "Shoes Index",
    "category": "shoes",
-   "products": 107,
+   "products": 104,
    "stores": 6,
    "keywords": [
     "shoe",
@@ -43,7 +43,7 @@
    "id": "clothing",
    "name": "Clothing Index",
    "category": "clothing",
-   "products": 139,
+   "products": 141,
    "stores": 5,
    "keywords": [
     "clothing",
@@ -78,7 +78,7 @@
    "id": "electronics",
    "name": "Electronics Index",
    "category": "electronics",
-   "products": 455,
+   "products": 453,
    "stores": 13,
    "keywords": [
     "electronic",
@@ -159,7 +159,7 @@
    "id": "beauty",
    "name": "Beauty Index",
    "category": "beauty",
-   "products": 283,
+   "products": 282,
    "stores": 7,
    "keywords": [
     "beauty",
@@ -227,7 +227,7 @@
    "id": "kids",
    "name": "Kids Index",
    "category": "kids",
-   "products": 179,
+   "products": 178,
    "stores": 5,
    "keywords": [
     "kid",
