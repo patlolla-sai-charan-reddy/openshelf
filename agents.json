@@ -5,7 +5,7 @@
    "id": "shoes",
    "name": "Shoes Index",
    "category": "shoes",
-   "products": 104,
+   "products": 103,
    "stores": 6,
    "keywords": [
     "shoe",
@@ -32,6 +32,7 @@
     "loewe",
     "new balance",
     "nike",
+    "on running",
     "puma",
     "rothy's",
     "saucony",
@@ -43,7 +44,7 @@
    "id": "clothing",
    "name": "Clothing Index",
    "category": "clothing",
-   "products": 141,
+   "products": 138,
    "stores": 5,
    "keywords": [
     "clothing",
@@ -78,7 +79,7 @@
    "id": "electronics",
    "name": "Electronics Index",
    "category": "electronics",
-   "products": 453,
+   "products": 456,
    "stores": 13,
    "keywords": [
     "electronic",
@@ -120,7 +121,7 @@
    "id": "home",
    "name": "Home Index",
    "category": "home",
-   "products": 306,
+   "products": 305,
    "stores": 11,
    "keywords": [
     "home",
@@ -159,7 +160,7 @@
    "id": "beauty",
    "name": "Beauty Index",
    "category": "beauty",
-   "products": 282,
+   "products": 272,
    "stores": 7,
    "keywords": [
     "beauty",
@@ -193,7 +194,7 @@
    "id": "sports",
    "name": "Sports Index",
    "category": "sports",
-   "products": 183,
+   "products": 182,
    "stores": 7,
    "keywords": [
     "sport",
@@ -227,7 +228,7 @@
    "id": "kids",
    "name": "Kids Index",
    "category": "kids",
-   "products": 178,
+   "products": 177,
    "stores": 5,
    "keywords": [
     "kid",
