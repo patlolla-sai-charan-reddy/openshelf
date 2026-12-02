@@ -5,7 +5,7 @@
    "id": "shoes",
    "name": "Shoes Index",
    "category": "shoes",
-   "products": 103,
+   "products": 102,
    "stores": 6,
    "keywords": [
     "shoe",
@@ -25,17 +25,16 @@
     "adidas",
     "allbirds",
     "asics",
-    "b.o.t.o.",
     "common projects",
     "converse",
     "jordan",
-    "loewe",
+    "kith",
     "new balance",
     "nike",
     "on running",
     "puma",
     "rothy's",
-    "saucony",
+    "ugg",
     "vans",
     "village pm"
    ]
@@ -44,7 +43,7 @@
    "id": "clothing",
    "name": "Clothing Index",
    "category": "clothing",
-   "products": 138,
+   "products": 167,
    "stores": 5,
    "keywords": [
     "clothing",
@@ -79,7 +78,7 @@
    "id": "electronics",
    "name": "Electronics Index",
    "category": "electronics",
-   "products": 456,
+   "products": 450,
    "stores": 13,
    "keywords": [
     "electronic",
@@ -160,7 +159,7 @@
    "id": "beauty",
    "name": "Beauty Index",
    "category": "beauty",
-   "products": 272,
+   "products": 284,
    "stores": 7,
    "keywords": [
     "beauty",
