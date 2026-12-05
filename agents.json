@@ -5,7 +5,7 @@
    "id": "shoes",
    "name": "Shoes Index",
    "category": "shoes",
-   "products": 99,
+   "products": 102,
    "stores": 6,
    "keywords": [
     "shoe",
@@ -30,6 +30,7 @@
     "converse",
     "jordan",
     "kith",
+    "kith women",
     "melissa",
     "new balance",
     "nike",
@@ -38,16 +39,16 @@
     "puma",
     "rothy's",
     "the north face",
-    "timberland",
     "ugg",
-    "vans"
+    "vans",
+    "village pm"
    ]
   },
   {
    "id": "clothing",
    "name": "Clothing Index",
    "category": "clothing",
-   "products": 152,
+   "products": 153,
    "stores": 5,
    "keywords": [
     "clothing",
@@ -82,7 +83,7 @@
    "id": "electronics",
    "name": "Electronics Index",
    "category": "electronics",
-   "products": 452,
+   "products": 453,
    "stores": 13,
    "keywords": [
     "electronic",
@@ -124,7 +125,7 @@
    "id": "home",
    "name": "Home Index",
    "category": "home",
-   "products": 305,
+   "products": 311,
    "stores": 11,
    "keywords": [
     "home",
@@ -163,7 +164,7 @@
    "id": "beauty",
    "name": "Beauty Index",
    "category": "beauty",
-   "products": 284,
+   "products": 283,
    "stores": 7,
    "keywords": [
     "beauty",
@@ -231,7 +232,7 @@
    "id": "kids",
    "name": "Kids Index",
    "category": "kids",
-   "products": 194,
+   "products": 190,
    "stores": 5,
    "keywords": [
     "kid",
