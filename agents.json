@@ -5,7 +5,7 @@
    "id": "shoes",
    "name": "Shoes Index",
    "category": "shoes",
-   "products": 101,
+   "products": 98,
    "stores": 6,
    "keywords": [
     "shoe",
@@ -48,7 +48,7 @@
    "id": "clothing",
    "name": "Clothing Index",
    "category": "clothing",
-   "products": 180,
+   "products": 171,
    "stores": 5,
    "keywords": [
     "clothing",
@@ -125,7 +125,7 @@
    "id": "home",
    "name": "Home Index",
    "category": "home",
-   "products": 309,
+   "products": 308,
    "stores": 11,
    "keywords": [
     "home",
