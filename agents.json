@@ -5,7 +5,7 @@
    "id": "shoes",
    "name": "Shoes Index",
    "category": "shoes",
-   "products": 98,
+   "products": 100,
    "stores": 6,
    "keywords": [
     "shoe",
@@ -22,11 +22,12 @@
     "slide"
    ],
    "brands": [
+    "abra",
     "adidas",
     "allbirds",
     "arc`teryx",
     "asics",
-    "common projects",
+    "camper",
     "converse",
     "jordan",
     "kith",
@@ -34,21 +35,22 @@
     "melissa",
     "new balance",
     "nike",
-    "on running",
+    "oao",
     "our legacy",
     "puma",
+    "red wing",
     "rothy's",
+    "second/layer",
     "the north face",
     "ugg",
-    "vans",
-    "village pm"
+    "vans"
    ]
   },
   {
    "id": "clothing",
    "name": "Clothing Index",
    "category": "clothing",
-   "products": 171,
+   "products": 186,
    "stores": 5,
    "keywords": [
     "clothing",
@@ -83,7 +85,7 @@
    "id": "electronics",
    "name": "Electronics Index",
    "category": "electronics",
-   "products": 455,
+   "products": 459,
    "stores": 13,
    "keywords": [
     "electronic",
@@ -125,7 +127,7 @@
    "id": "home",
    "name": "Home Index",
    "category": "home",
-   "products": 308,
+   "products": 311,
    "stores": 11,
    "keywords": [
     "home",
@@ -232,7 +234,7 @@
    "id": "kids",
    "name": "Kids Index",
    "category": "kids",
-   "products": 189,
+   "products": 186,
    "stores": 5,
    "keywords": [
     "kid",
