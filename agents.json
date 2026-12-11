@@ -5,7 +5,7 @@
    "id": "shoes",
    "name": "Shoes Index",
    "category": "shoes",
-   "products": 98,
+   "products": 97,
    "stores": 6,
    "keywords": [
     "shoe",
@@ -22,33 +22,29 @@
     "slide"
    ],
    "brands": [
-    "abra",
     "allbirds",
     "asics",
     "b.o.t.o.",
-    "camper",
     "chamula",
     "converse",
     "femme la",
     "jordan",
-    "kith baby",
-    "kith women",
+    "mm6 maison margiela",
     "nike",
-    "oao",
     "paraboot",
     "puma",
-    "red wing",
     "rothy's",
+    "salomon",
     "saucony",
     "sebago",
-    "second/layer"
+    "vans"
    ]
   },
   {
    "id": "clothing",
    "name": "Clothing Index",
    "category": "clothing",
-   "products": 167,
+   "products": 170,
    "stores": 5,
    "keywords": [
     "clothing",
@@ -83,7 +79,7 @@
    "id": "electronics",
    "name": "Electronics Index",
    "category": "electronics",
-   "products": 464,
+   "products": 462,
    "stores": 13,
    "keywords": [
     "electronic",
@@ -125,7 +121,7 @@
    "id": "home",
    "name": "Home Index",
    "category": "home",
-   "products": 310,
+   "products": 309,
    "stores": 11,
    "keywords": [
     "home",
@@ -198,7 +194,7 @@
    "id": "sports",
    "name": "Sports Index",
    "category": "sports",
-   "products": 185,
+   "products": 183,
    "stores": 7,
    "keywords": [
     "sport",
@@ -232,7 +228,7 @@
    "id": "kids",
    "name": "Kids Index",
    "category": "kids",
-   "products": 193,
+   "products": 195,
    "stores": 5,
    "keywords": [
     "kid",
