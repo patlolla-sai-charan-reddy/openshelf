@@ -5,7 +5,7 @@
    "id": "shoes",
    "name": "Shoes Index",
    "category": "shoes",
-   "products": 97,
+   "products": 98,
    "stores": 6,
    "keywords": [
     "shoe",
@@ -31,7 +31,6 @@
     "converse",
     "jordan",
     "kith women",
-    "melissa",
     "mm6 maison margiela",
     "new balance",
     "nike",
@@ -44,7 +43,6 @@
     "saucony",
     "sebago",
     "second/layer",
-    "the north face",
     "timberland",
     "vans"
    ]
@@ -88,7 +86,7 @@
    "id": "electronics",
    "name": "Electronics Index",
    "category": "electronics",
-   "products": 455,
+   "products": 459,
    "stores": 13,
    "keywords": [
     "electronic",
@@ -130,7 +128,7 @@
    "id": "home",
    "name": "Home Index",
    "category": "home",
-   "products": 309,
+   "products": 308,
    "stores": 11,
    "keywords": [
     "home",
@@ -203,7 +201,7 @@
    "id": "sports",
    "name": "Sports Index",
    "category": "sports",
-   "products": 180,
+   "products": 182,
    "stores": 7,
    "keywords": [
     "sport",
@@ -237,7 +235,7 @@
    "id": "kids",
    "name": "Kids Index",
    "category": "kids",
-   "products": 192,
+   "products": 191,
    "stores": 5,
    "keywords": [
     "kid",
