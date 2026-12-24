@@ -5,7 +5,7 @@
    "id": "shoes",
    "name": "Shoes Index",
    "category": "shoes",
-   "products": 101,
+   "products": 104,
    "stores": 6,
    "keywords": [
     "shoe",
@@ -22,36 +22,29 @@
     "slide"
    ],
    "brands": [
-    "abra",
     "adidas",
     "allbirds",
     "asics",
-    "black suede studio",
-    "camper",
     "converse",
+    "g.h. bass",
+    "hoka",
     "jordan",
-    "kith women",
-    "mm6 maison margiela",
     "new balance",
     "nike",
-    "oao",
-    "pennon",
     "puma",
-    "roa",
     "rothy's",
     "salomon",
     "saucony",
-    "sebago",
-    "second/layer",
     "timberland",
-    "vans"
+    "vans",
+    "veja"
    ]
   },
   {
    "id": "clothing",
    "name": "Clothing Index",
    "category": "clothing",
-   "products": 159,
+   "products": 102,
    "stores": 5,
    "keywords": [
     "clothing",
@@ -235,7 +228,7 @@
    "id": "kids",
    "name": "Kids Index",
    "category": "kids",
-   "products": 182,
+   "products": 183,
    "stores": 5,
    "keywords": [
     "kid",
