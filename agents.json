@@ -5,7 +5,7 @@
    "id": "shoes",
    "name": "Shoes Index",
    "category": "shoes",
-   "products": 104,
+   "products": 102,
    "stores": 6,
    "keywords": [
     "shoe",
@@ -28,14 +28,14 @@
     "converse",
     "g.h. bass",
     "hoka",
-    "jordan",
+    "kith",
     "new balance",
     "nike",
     "puma",
     "rothy's",
-    "salomon",
     "saucony",
-    "timberland",
+    "sorel",
+    "teva",
     "vans",
     "veja"
    ]
@@ -79,7 +79,7 @@
    "id": "electronics",
    "name": "Electronics Index",
    "category": "electronics",
-   "products": 460,
+   "products": 445,
    "stores": 13,
    "keywords": [
     "electronic",
@@ -121,7 +121,7 @@
    "id": "home",
    "name": "Home Index",
    "category": "home",
-   "products": 308,
+   "products": 304,
    "stores": 11,
    "keywords": [
     "home",
@@ -160,7 +160,7 @@
    "id": "beauty",
    "name": "Beauty Index",
    "category": "beauty",
-   "products": 287,
+   "products": 286,
    "stores": 7,
    "keywords": [
     "beauty",
@@ -194,7 +194,7 @@
    "id": "sports",
    "name": "Sports Index",
    "category": "sports",
-   "products": 181,
+   "products": 182,
    "stores": 7,
    "keywords": [
     "sport",
