@@ -25,6 +25,7 @@
     "adidas",
     "allbirds",
     "asics",
+    "black suede studio",
     "converse",
     "g.h. bass",
     "jordan",
@@ -45,7 +46,7 @@
    "id": "clothing",
    "name": "Clothing Index",
    "category": "clothing",
-   "products": 113,
+   "products": 116,
    "stores": 5,
    "keywords": [
     "clothing",
@@ -229,7 +230,7 @@
    "id": "kids",
    "name": "Kids Index",
    "category": "kids",
-   "products": 183,
+   "products": 188,
    "stores": 5,
    "keywords": [
     "kid",
