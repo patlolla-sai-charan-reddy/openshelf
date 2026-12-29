@@ -5,7 +5,7 @@
    "id": "shoes",
    "name": "Shoes Index",
    "category": "shoes",
-   "products": 109,
+   "products": 108,
    "stores": 6,
    "keywords": [
     "shoe",
@@ -36,7 +36,7 @@
     "rothy's",
     "salomon",
     "saucony",
-    "sorel",
+    "spunge",
     "teva",
     "vans",
     "veja"
@@ -46,7 +46,7 @@
    "id": "clothing",
    "name": "Clothing Index",
    "category": "clothing",
-   "products": 116,
+   "products": 112,
    "stores": 5,
    "keywords": [
     "clothing",
@@ -81,7 +81,7 @@
    "id": "electronics",
    "name": "Electronics Index",
    "category": "electronics",
-   "products": 459,
+   "products": 457,
    "stores": 13,
    "keywords": [
     "electronic",
@@ -123,7 +123,7 @@
    "id": "home",
    "name": "Home Index",
    "category": "home",
-   "products": 304,
+   "products": 310,
    "stores": 11,
    "keywords": [
     "home",
@@ -230,7 +230,7 @@
    "id": "kids",
    "name": "Kids Index",
    "category": "kids",
-   "products": 188,
+   "products": 186,
    "stores": 5,
    "keywords": [
     "kid",
