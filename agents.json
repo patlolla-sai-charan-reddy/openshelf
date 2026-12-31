@@ -46,7 +46,7 @@
    "id": "clothing",
    "name": "Clothing Index",
    "category": "clothing",
-   "products": 114,
+   "products": 119,
    "stores": 5,
    "keywords": [
     "clothing",
@@ -81,7 +81,7 @@
    "id": "electronics",
    "name": "Electronics Index",
    "category": "electronics",
-   "products": 457,
+   "products": 458,
    "stores": 13,
    "keywords": [
     "electronic",
@@ -230,7 +230,7 @@
    "id": "kids",
    "name": "Kids Index",
    "category": "kids",
-   "products": 186,
+   "products": 191,
    "stores": 5,
    "keywords": [
     "kid",
